@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anupriya S | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Anupriya<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#dreams">Future Goals</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h3>Hi there! I am</h3>
+                <h1>Anupriya S</h1>
+                <p class="subtitle">3rd Year BTech CSE Student at FISAT Angamaly, Kerala</p>
+                <p class="bio-snippet">Cloud Computing Intern | Content Writer | Tech Enthusiast</p>
+                <a href="#contact" class="btn">Let's Connect</a>
+            </div>
+            <div class="hero-image">
+                <img src="annovaportfolio.jpeg" alt="Anupriya S">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I am a passionate Computer Science student deeply engaged in tech communities and leadership roles. Currently, I serve as the <strong>WiCE of IEEE FISAT SB</strong> and work as an <strong>Associate Content Writer</strong> for IEEE FISAT SB. I love exploring new technologies, participating in global innovations, and expressing my creative side through various mediums.</p>
+                
+                <h3 class="sub-heading">My Hobbies</h3>
+                <div class="hobbies-grid">
+                    <span class="hobby-badge"><i class="fas fa-guitar"></i> Play Ukulele</span>
+                    <span class="hobby-badge"><i class="fas fa-plane"></i> Travelling</span>
+                    <span class="hobby-badge"><i class="fas fa-microphone"></i> Singing</span>
+                    <span class="hobby-badge"><i class="fas fa-language"></i> Learning Korean</span>
+                    <span class="hobby-badge"><i class="fas fa-globe-asia"></i> Learning Arabic</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Experience & Achievements</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <span class="tag">Current Role</span>
+                    <h3>Cloud Computing Intern</h3>
+                    <h4>IIIT Kottayam &times; IEEE SPS Kerala Chapter</h4>
+                    <p>Engaged in a rigorous 2-month hybrid internship focusing on cloud infrastructure, architecture, and practical cloud ecosystem deployments.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="tag">Community & Open Source</span>
+                    <h3>GSSoC Campus Ambassador & Contributor</h3>
+                    <h4>GirlScript Summer of Code</h4>
+                    <p>Successfully contributed to open-source projects, ranking in at <strong>All India Rank 23</strong> while mentoring peers as a campus ambassador.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="tag">Global Opportunities</span>
+                    <h3>L'Oréal Brandstorm 2026</h3>
+                    <h4>Participant & Innovator</h4>
+                    <p>Designed and presented technological concepts intersecting luxury and modern tech for one of the world's largest innovation competitions.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="tag">Leadership & Strategy</span>
+                    <h3>Campus Ambassador</h3>
+                    <h4>IIT Bombay Techfest</h4>
+                    <p>Represented Asia's largest science and technology festival at the college level, managing outreach and student engagement initiatives.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="tag">Scholarships & Tech Programs</span>
+                    <h3>Scholar & Facilitator</h3>
+                    <h4>SheFi Scholar & Google Cloud Arcade Facilitator</h4>
+                    <p>Deepened engineering skills in decentralized finance (DeFi/Web3) through SheFi, and guided students through hands-on Google Cloud pathways.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="dreams" class="dreams">
+        <div class="container">
+            <h2>Upcoming Projects & Dreams</h2>
+            <div class="dreams-grid">
+                <div class="dream-card upcoming">
+                    <div class="icon-box"><i class="fas fa-landmark"></i></div>
+                    <h3>Model United Nations (MUN 2026)</h3>
+                    <p><strong>July 2026:</strong> Stepping up as a delegate representing Bolivia in the World Health Organization (WHO) category.</p>
+                </div>
+
+                <div class="dream-card plan-a">
+                    <div class="icon-box"><i class="fas fa-briefcase"></i></div>
+                    <h3>Plan A</h3>
+                    <p>Secure a corporate internship opportunity at <strong>L'Oréal</strong> to apply innovation strategy at scale.</p>
+                </div>
+
+                <div class="dream-card plan-b">
+                    <div class="icon-box"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Plan B</h3>
+                    <p>Crack civil services examinations to serve the country as an <strong>Indian Foreign Service (IFS) Officer</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Let's talk about tech, open source, or music!</p>
+            
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <div class="social-links">
+                <a href="mailto:anupriya.1e2@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/anupriya-s-a656b331a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Anupriya S. Crafted with ❤️.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
